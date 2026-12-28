@@ -1,0 +1,326 @@
+{
+  "intro": "L’opposition documentée repose principalement sur les usages du gaz, l’eau et le débat public. Les soutiens valorisent la reconversion, l’IA et la récupération de chaleur. Les critiques des impacts ne valent pas toutes opposition générale au projet.",
+  "griefs": [
+    {
+      "id": "g01",
+      "title": "Gaz fossile et bilan carbone",
+      "text": "Le gaz transitoire est le principal axe de controverse : les estimations d’émissions dépendent du taux de fonctionnement. Les critiques de Clim’actifs, Pauline Denis et Lou Welgryn sont documentées, sans assimiler toute la population à ces positions.",
+      "evidence_ids": [
+        "e_gaz",
+        "e_gasmax",
+        "e_climat",
+        "e_local",
+        "e_datagood"
+      ],
+      "source_ids": [
+        "s03",
+        "s02",
+        "s10"
+      ]
+    },
+    {
+      "id": "g02",
+      "title": "Eau et refroidissement",
+      "text": "Le collectif s’inquiète de l’eau. Les estimations de consommation sont très divergentes (promoteur 2025 et modélisation citée en 2026) et ne portent pas nécessairement sur les mêmes phases ou périmètres.",
+      "evidence_ids": [
+        "e_water",
+        "e_petition",
+        "e_tech"
+      ],
+      "source_ids": [
+        "s15",
+        "s10",
+        "s07",
+        "p_petition",
+        "p_radio",
+        "p_bsky",
+        "s06"
+      ]
+    },
+    {
+      "id": "g03",
+      "title": "Transparence et débat public",
+      "text": "Clim’actifs réclame un débat et a lancé une pétition. Une PPVE a toutefois été organisée du 26 août au 9 septembre. Sa tenue ne tranche pas l’appréciation de la qualité du dialogue.",
+      "evidence_ids": [
+        "e_petition",
+        "e_ppve",
+        "e_local"
+      ],
+      "source_ids": [
+        "p_petition",
+        "p_radio",
+        "p_bsky",
+        "s06",
+        "p_pref",
+        "s10",
+        "s03"
+      ]
+    },
+    {
+      "id": "g04",
+      "title": "Nuisances et conditions d’exploitation",
+      "text": "Le promoteur promet une performance environnementale améliorée ; les annexes préfectorales répertorient une étude acoustique. Résultats, seuils et mesures de bruit non relus intégralement.",
+      "evidence_ids": [
+        "e_tech",
+        "e_ppve",
+        "e_apc"
+      ],
+      "source_ids": [
+        "s07",
+        "s06",
+        "s15",
+        "p_pref",
+        "s10",
+        "s03",
+        "p_apc"
+      ]
+    },
+    {
+      "id": "g05",
+      "title": "Soutenabilité des réseaux",
+      "text": "The Shift Project alerte sur le risque de transférer vers le gaz des besoins qui ne peuvent être raccordés rapidement au réseau électrique. RTE distingue saturation contractuelle et physique et dément être à l’origine du maintien des groupes gaz.",
+      "evidence_ids": [
+        "e_climat",
+        "e_rte_deny",
+        "e_rte"
+      ],
+      "source_ids": [
+        "s10",
+        "s03",
+        "s15"
+      ]
+    },
+    {
+      "id": "g06",
+      "title": "Retombées territoriales et chaleur",
+      "text": "Les soutiens mettent en avant la reconversion de la friche, le potentiel d’emplois et de chaleur récupérée. Ces annonces ne résolvent pas à elles seules les critiques et doivent être suivies par des données d’exploitation.",
+      "evidence_ids": [
+        "e_cabbalr",
+        "e_jobs",
+        "e_heat",
+        "e_support"
+      ],
+      "source_ids": [
+        "s10",
+        "s11",
+        "s15",
+        "p_dahan",
+        "s07",
+        "s06"
+      ]
+    }
+  ],
+  "vigilance": [
+    {
+      "id": "v01",
+      "title": "État des autorisations",
+      "text": "APC daté du 27 octobre et publié le 28. Récupérer l’acte intégral, sa portée, prescriptions et éventuelles autorisations complémentaires ; ne pas déduire un permis global.",
+      "evidence_ids": [
+        "e_apc",
+        "e_ppve"
+      ],
+      "source_ids": [
+        "p_apc",
+        "p_pref",
+        "s10",
+        "s03"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "Calendrier et puissance électrique",
+      "text": "Séparer capacités installées, en test, commercialisées, appelées et puissance de raccordement : 60 MW rapportés en décembre, 120 MW annoncés fin 2026, 240 MW cible 2027/2028 ; raccordement RTE évoqué vers 2030.",
+      "evidence_ids": [
+        "e_start",
+        "e_nebius",
+        "e_nfi",
+        "e_rte"
+      ],
+      "source_ids": [
+        "s09",
+        "s06",
+        "s05",
+        "s07",
+        "s14",
+        "p_nebius",
+        "s11",
+        "s03",
+        "s10",
+        "s15"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "Contrat NaTran ≠ consommation",
+      "text": "Le 14 octobre documente la signature, pas la mise en service des groupes ou un volume de gaz consommé. Actualiser autorisations, régime d’usage et heures de fonctionnement.",
+      "evidence_ids": [
+        "e_natran",
+        "e_gaz",
+        "e_gasmax"
+      ],
+      "source_ids": [
+        "p_natran",
+        "s03",
+        "s10",
+        "s02"
+      ]
+    },
+    {
+      "id": "v04",
+      "title": "Puissance des groupes",
+      "text": "Retenir 19 MW électriques maximum pour quinze groupes au total selon Le Monde ; la reprise DCMag est ambiguë. Distinguer phase initiale d’une possible phase ultérieure.",
+      "evidence_ids": [
+        "e_gaz",
+        "e_gasmax"
+      ],
+      "source_ids": [
+        "s03",
+        "s02",
+        "s10"
+      ]
+    },
+    {
+      "id": "v05",
+      "title": "Émissions, biogaz et fumées",
+      "text": "Quantifier les émissions réelles par phase ; distinguer promesses, négociations de biogaz et traitement des fumées d’un contrat et d’un contrôle effectif.",
+      "evidence_ids": [
+        "e_gasmax",
+        "e_gasbio"
+      ],
+      "source_ids": [
+        "s10",
+        "s03",
+        "p_natran"
+      ]
+    },
+    {
+      "id": "v06",
+      "title": "Eau : périmètres non comparables",
+      "text": "Clarifier consommation/prélèvement, débit, technologie et source d’eau par phase pour comparer 10 000 m³/an (2025) et 5,94 millions m³/an (estimation externe citée).",
+      "evidence_ids": [
+        "e_water",
+        "e_petition"
+      ],
+      "source_ids": [
+        "s15",
+        "s10",
+        "s07",
+        "p_petition",
+        "p_radio",
+        "p_bsky",
+        "s06"
+      ]
+    },
+    {
+      "id": "v07",
+      "title": "Chaleur fatale",
+      "text": "La serre, la vapeur et le chauffage des bâtiments sont des pistes annoncées. Vérifier partenaires, contrats, capacité réellement valorisable et calendrier.",
+      "evidence_ids": [
+        "e_heat"
+      ],
+      "source_ids": [
+        "s07",
+        "s15",
+        "s06"
+      ]
+    },
+    {
+      "id": "v08",
+      "title": "Dialogue local",
+      "text": "Pétition, tracts et demande de débat documentés. Aucun sondage de l’opinion locale, niveau de participation durable ou réponse du maire établi.",
+      "evidence_ids": [
+        "e_petition",
+        "e_local",
+        "e_mayor"
+      ],
+      "source_ids": [
+        "p_petition",
+        "p_radio",
+        "p_bsky",
+        "s06",
+        "s10"
+      ]
+    },
+    {
+      "id": "v09",
+      "title": "Montants d’investissement",
+      "text": "1,5 Md€, 8 Md€ et 16 Md€ sont des annonces à des dates et périmètres différents ; ne pas les additionner ni les traiter comme des capex réalisés.",
+      "evidence_ids": [
+        "e_finance"
+      ],
+      "source_ids": [
+        "s15",
+        "s09",
+        "s05",
+        "s13"
+      ]
+    },
+    {
+      "id": "v10",
+      "title": "Emplois et formation",
+      "text": "Vérifier créations nettes, emplois permanents et temporaires, sous-traitance, calendrier. Les annonces de 30 puis 50 emplois permanents ne sont pas des effectifs certifiés.",
+      "evidence_ids": [
+        "e_jobs",
+        "e_support"
+      ],
+      "source_ids": [
+        "s15",
+        "p_dahan",
+        "s11"
+      ]
+    },
+    {
+      "id": "v11",
+      "title": "RTE : divergence sur le maintien du gaz",
+      "text": "Distinguer ce que le promoteur attribue à RTE de la réponse du gestionnaire qui nie en avoir fait la demande. Aucune relation causale prouvée.",
+      "evidence_ids": [
+        "e_rte_deny"
+      ],
+      "source_ids": [
+        "s10",
+        "s03"
+      ]
+    },
+    {
+      "id": "v12",
+      "title": "Signaux nationaux et dossiers voisins",
+      "text": "Ne pas comptabiliser les cinq contrats GRDF comme le contrat NaTran de Béthune, ni transposer l’opposition du Douaisis ou d’autres sites.",
+      "evidence_ids": [
+        "e_grdf",
+        "e_douaisis"
+      ],
+      "source_ids": [
+        "s03",
+        "s04",
+        "s10",
+        "s12"
+      ]
+    },
+    {
+      "id": "v13",
+      "title": "Dates de source et reprises",
+      "text": "Le corpus contient une reprise du Monde, un relais social Reporterre et des reprises locales ; la date de collecte n’est pas assimilée à la publication. Les pages mises à jour ne prouvent pas la date de chaque formulation.",
+      "evidence_ids": [
+        "e_gaz",
+        "e_relay",
+        "e_region",
+        "e_start",
+        "e_nfi"
+      ],
+      "source_ids": [
+        "s03",
+        "s02",
+        "s10",
+        "s08",
+        "s13",
+        "s12",
+        "s09",
+        "s06",
+        "s05",
+        "s07",
+        "s11"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-28"
+}

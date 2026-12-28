@@ -1,0 +1,600 @@
+[
+  {
+    "id": "claim_azur",
+    "subject_id": "azur",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Développe la reconversion, défend un appoint gazier transitoire et la valorisation de chaleur ; cible 240 MW annoncée.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_foncier",
+      "e_natran",
+      "e_gaz",
+      "e_heat",
+      "e_gasbio"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_vannier",
+    "subject_id": "vannier",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Explique le choix de la friche et défend le gaz comme complément temporaire, puis appoint ; annonce biogaz et réemploi de chaleur.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_initial",
+      "e_natran",
+      "e_gasbio",
+      "e_heat"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_nebius",
+    "subject_id": "nebius",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Porte le déploiement des équipements de calcul et annonce une capacité cible de 240 MW ; calendrier effectif à vérifier.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_nebius",
+      "e_nfi",
+      "e_foncier",
+      "e_start"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_blackwell",
+    "subject_id": "blackwell",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Explique le choix de la France dans le cadre de la stratégie de développement de Nebius.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_nebius",
+      "e_dahan"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_sig",
+    "subject_id": "sig",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Le bail avec Azur et le dépôt du dossier sont documentés. Aucune position autonome sur le recours au gaz n’est établie.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_ppve",
+      "e_apc"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_unissart",
+    "subject_id": "unissart",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Décrit la capacité électrique préexistante et le contrat des entreprises déjà implantées ; pas d’avis politique attribué.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_initial"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_stelia",
+    "subject_id": "stelia",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Partenaire technique d’Azur dans le reportage 2025, sans position environnementale ou politique autonome établie.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_stelia"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_scarbrough",
+    "subject_id": "scarbrough",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Juge le bâtiment particulièrement adapté aux infrastructures IA ; avis limité à la configuration technique.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_stelia"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_natran",
+    "subject_id": "natran",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Contrat signé avec Azur le 14 octobre selon sa DG ; défend la complémentarité et le rôle de secours du gaz. Pas de preuve de consommation effective.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_natran",
+      "e_grdf",
+      "e_gasbio"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_meunier",
+    "subject_id": "meunier",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Déclare avoir signé le contrat le 14 octobre 2026 et présente le gaz comme solution transitoire puis de secours.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_natran",
+      "e_gasbio"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_rte",
+    "subject_id": "rte",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Démarches de raccordement citées dès 2025 ; RTE conteste avoir demandé le maintien des moteurs gaz. Le calendrier 2030 est rapporté, pas garanti.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial",
+      "e_rte",
+      "e_rte_deny"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_enedis",
+    "subject_id": "enedis",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Postes existants cités dans le dossier rapporté ; modalités de son intervention et position propre non documentées.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_rte"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_grdf",
+    "subject_id": "grdf",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Études et contrats nationaux rapportés, sans contrat de distribution identifié pour Béthune. Le contrat local relève de NaTran.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_prefecture",
+    "subject_id": "prefecture",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "A ouvert la PPVE et répertorie l’APC du 27 octobre. Une décision administrative n’est pas une adhésion politique ; texte intégral à examiner.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_ppve",
+      "e_apc"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_nfi",
+    "subject_id": "nfi",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Présente Béthune comme projet stratégique et facilite les échanges avec opérateurs et institutions.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_support",
+      "e_nfi"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_region",
+    "subject_id": "region",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Mobilisation institutionnelle rapportée par Nord France Invest ; aucun avis individuel d’élu ou approbation réglementaire déduit.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_support",
+      "e_dahan"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_businessfrance",
+    "subject_id": "businessfrance",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Citée dans la coordination de l’implantation par Nord France Invest, sans prise de position autonome détaillée.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_support"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_cabbalr",
+    "subject_id": "cabbalr",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Salue la reconversion industrielle et le potentiel de réemploi de la chaleur ; pas de soutien spécifique aux groupes gaz établi.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_cabbalr",
+      "e_support"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_gacquerre",
+    "subject_id": "gacquerre",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Le collectif lui adresse une demande de débat le 27 octobre ; réponse et avis personnel non documentés.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_mayor"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_climactifs",
+    "subject_id": "climactifs",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Opposition à l’implantation ; demande de débat public, pétition du 16 novembre, information locale sur les enjeux climatiques et hydriques.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_petition",
+      "e_local"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_helle",
+    "subject_id": "helle",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Critique l’impact climatique ; mène des actions d’information avec le collectif selon Reporterre.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_local"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_shift",
+    "subject_id": "shift",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Une membre alerte sur le recours gazier de Béthune et la compatibilité des trajectoires IA et climatiques. Pas d’opposition générale à tout projet déduite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_climat"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_denis",
+    "subject_id": "denis",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Critique le basculement du secours vers la production courante au gaz et appelle à une planification cohérente avec les objectifs climatiques.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_climat"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_dataforgood",
+    "subject_id": "dataforgood",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Sa coprésidente critique la trajectoire fossile de la filière ; association coauteure d’une modélisation de l’eau citée, non vérifiée ici.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_datagood"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_welgryn",
+    "subject_id": "welgryn",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Exprime une critique de l’essor du gaz dans les data centers ; aucune opposition à l’ensemble du numérique n’est inférée.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_datagood"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_hubblo",
+    "subject_id": "hubblo",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Sa cartographie avec Data for Good est citée pour une estimation d’eau ; pas de prise de position propre établie.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_datagood",
+      "e_water"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_nvidia",
+    "subject_id": "nvidia",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Matériel cité par La Voix du Nord, sans preuve de capacité d’exploitation mesurée ni avis sur l’implantation.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_nvidia"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_watts",
+    "subject_id": "watts",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Décrit le câblage et les travaux ; pas de prise de position sur les controverses.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_watts"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_bridgestone",
+    "subject_id": "bridgestone",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Ancienne activité pneumatique ; aucun rôle dans le développement actuel déduit de l’occupation historique.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_foncier"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_reporterre",
+    "subject_id": "reporterre",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Enquête critique sur le gaz et les impacts ; la fonction médiatique ne vaut pas une opposition politique attribuée.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_relay",
+      "e_gasmax",
+      "e_local"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_manach",
+    "subject_id": "manach",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Relais social de l’enquête du média, non preuve indépendante.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_relay"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_lvdn",
+    "subject_id": "presse_lvdn",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Reportages de septembre 2025 et décembre 2026 sur les acteurs, les étapes et la pétition.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_start",
+      "e_tech",
+      "e_petition"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_monde",
+    "subject_id": "presse_monde",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Enquête sur le recours gazier et les déclarations des gestionnaires de réseau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_gaz",
+      "e_grdf",
+      "e_rte_deny"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_ici",
+    "subject_id": "presse_ici",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Reportage sur Béthune et un dossier distinct dans le Douaisis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_tech",
+      "e_watts",
+      "e_douaisis"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_dahan",
+    "subject_id": "dahan",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Salue la réindustrialisation et rapporte les emplois annoncés ; date de publication non établie.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_dahan",
+      "e_jobs"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_tribune",
+    "subject_id": "presse_tribune",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Documente l’annonce de Nebius en février 2026.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_nebius"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_nord",
+    "subject_id": "presse_nord",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Rapporte les travaux et les capacités annoncées ; reprise/corroboration locale à distinguer d’un nouveau jalon.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_start",
+      "e_foncier"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_smart",
+    "subject_id": "presse_smart",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Clarifie les chiffres des gestionnaires de gaz et les limites des décomptes.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_dc",
+    "subject_id": "presse_dc",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Relais du Monde ; une formulation ambiguë sur 19 MW est corrigée au regard de la source initiale.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_gaz"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_usine",
+    "subject_id": "presse_usine",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Traite la stratégie régionale, la reconversion et les projets voisins.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_region"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_presse_micros",
+    "subject_id": "presse_micros",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Documente la prise de parole du collectif local via une notice de podcast.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_petition"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_pitollet",
+    "subject_id": "pitollet",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Explique la stratégie régionale d’accueil des data centers, sans position autonome précise sur Béthune dans sa citation.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_region"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  },
+  {
+    "id": "claim_laurence",
+    "subject_id": "laurence",
+    "project_id": "project_bethune",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Évoque les contraintes d’accès au réseau de distribution en général ; aucun avis spécifique sur Béthune déduit.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "last_reviewed_at": "2026-12-28"
+  }
+]

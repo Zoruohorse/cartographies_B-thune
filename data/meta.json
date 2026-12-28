@@ -1,0 +1,10 @@
+{
+  "title": "Cartographie interactive — Data center de Béthune",
+  "subtitle": "Ancien site Bridgestone : reconversion par Azur Datacenter pour Nebius, montée en puissance annoncée à 240 MW. Enjeux de raccordement électrique, d’appoint gazier, de climat, d’eau et d’acceptabilité.",
+  "id": "project_bethune",
+  "network_center_id": "project_bethune",
+  "data_notice": "Base arrêtée au 28 décembre 2026 : 14 ressources du fichier et 8 compléments publics ciblés. Positions et liens attribués ; dates de collecte séparées. La portée de l’APC du 27 octobre et les consommations effectives restent à vérifier.",
+  "last_updated": "2026-12-28",
+  "source_workbook_last": "Data center - Béthune.xlsx",
+  "source_workbook_sha256": "1de2af5355f37ea09d735c1cac1b47609ddcb5278886adc524e3ddd80d0246db"
+}

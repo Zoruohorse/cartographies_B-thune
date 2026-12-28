@@ -1,0 +1,190 @@
+{
+  "workbook": "Data center - Béthune.xlsx",
+  "sha256": "1de2af5355f37ea09d735c1cac1b47609ddcb5278886adc524e3ddd80d0246db",
+  "total_rows": 14,
+  "review": [
+    {
+      "excel_row": 2,
+      "source_id": "s02",
+      "decision": "Reprise / enrichissement",
+      "evidence_ids": [
+        "e_gaz"
+      ],
+      "reason": "Reprise de la ligne 3 ; ambiguïté 19 MW corrigée (ensemble des quinze)."
+    },
+    {
+      "excel_row": 3,
+      "source_id": "s03",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_gaz",
+        "e_gasmax",
+        "e_natran",
+        "e_rte",
+        "e_rte_deny",
+        "e_grdf",
+        "e_climat",
+        "e_gasbio"
+      ],
+      "reason": "Source pivot du dossier gaz ; chiffres et propos attribués."
+    },
+    {
+      "excel_row": 4,
+      "source_id": "s04",
+      "decision": "Enrichissement",
+      "evidence_ids": [
+        "e_grdf"
+      ],
+      "reason": "Reprise analytique du Monde ; différenciation transport/distribution et des usages."
+    },
+    {
+      "excel_row": 5,
+      "source_id": "s05",
+      "decision": "Corroboration",
+      "evidence_ids": [
+        "e_start",
+        "e_foncier",
+        "e_finance"
+      ],
+      "reason": "Reprise régionale ; 60 MW rapportés, deuxième salle en aménagement, montants annoncés."
+    },
+    {
+      "excel_row": 6,
+      "source_id": "s06",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_foncier",
+        "e_tech",
+        "e_start",
+        "e_nvidia",
+        "e_petition"
+      ],
+      "reason": "Résumé et détails techniques, acteurs, annonce d’une pétition ; pas de données de sécurité ni de GPU déduites."
+    },
+    {
+      "excel_row": 7,
+      "source_id": "s07",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_tech",
+        "e_heat",
+        "e_watts"
+      ],
+      "reason": "Reportage sur les infrastructures et les pistes de chaleur ; technicien cité."
+    },
+    {
+      "excel_row": 8,
+      "source_id": "s08",
+      "decision": "Reprise",
+      "evidence_ids": [
+        "e_relay"
+      ],
+      "reason": "Relais de la ligne 10 ; pas de nouvelle preuve indépendante."
+    },
+    {
+      "excel_row": 9,
+      "source_id": "s09",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_start",
+        "e_finance"
+      ],
+      "reason": "Démarrage/test et montants annoncés ; pas d’accès commercial confirmé."
+    },
+    {
+      "excel_row": 10,
+      "source_id": "s10",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_gasmax",
+        "e_local",
+        "e_datagood",
+        "e_climat",
+        "e_rte_deny",
+        "e_cabbalr"
+      ],
+      "reason": "Enquête sur l’appoint gazier et opposition ; vérification officielle PPVE en complément."
+    },
+    {
+      "excel_row": 11,
+      "source_id": "s11",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_nfi",
+        "e_support"
+      ],
+      "reason": "Source promotionnelle de NFI ; version publiée 3 juin, actualisée 7 décembre ; acteur direct et partenaires."
+    },
+    {
+      "excel_row": 12,
+      "source_id": "s12",
+      "decision": "Contexte seulement",
+      "evidence_ids": [
+        "e_douaisis"
+      ],
+      "reason": "Opposition au poste électrique du Douaisis, dossier distinct ; aucun acteur opposant transposé."
+    },
+    {
+      "excel_row": 13,
+      "source_id": "s13",
+      "decision": "Contexte / enrichissement",
+      "evidence_ids": [
+        "e_region",
+        "e_finance"
+      ],
+      "reason": "Lien Bing décodé vers L’Usine Nouvelle ; montants annoncés et stratégie régionale."
+    },
+    {
+      "excel_row": 14,
+      "source_id": "s14",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_nebius"
+      ],
+      "reason": "Annonce de février : phases prévisionnelles et acteur de communication."
+    },
+    {
+      "excel_row": 15,
+      "source_id": "s15",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_bail",
+        "e_stelia",
+        "e_initial",
+        "e_water",
+        "e_heat",
+        "e_jobs"
+      ],
+      "reason": "Historique - bail, acteurs, données initiales ; ne pas substituer aux valeurs ultérieures."
+    }
+  ],
+  "complementary_sources": [
+    "p_pref",
+    "p_apc",
+    "p_natran",
+    "p_petition",
+    "p_radio",
+    "p_bsky",
+    "p_nebius",
+    "p_dahan"
+  ],
+  "limits": [
+    "Le registre officiel confirme l’APC, mais le PDF intégral inaccessible à la recherche.",
+    "Sources en presse : données attribuées, pas de contrôle autonome de chaque chiffre.",
+    "Le corpus contient des résumés et reprises ; pas de reproduction des textes.",
+    "Les acteurs de contexte ne sont pas des opposants de Béthune.",
+    "Dates non confirmées restent null et hors histogrammes."
+  ],
+  "counts": {
+    "actors": 43,
+    "relations": 53,
+    "evidence": 35,
+    "sources": 22,
+    "milestones": 18,
+    "facts": 13,
+    "griefs": 6,
+    "vigilance": 13,
+    "direct_dated": 26,
+    "context_dated": 3
+  }
+}

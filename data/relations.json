@@ -1,0 +1,595 @@
+[
+  {
+    "id": "rel_001",
+    "source_id": "azur",
+    "target_id": "project_bethune",
+    "type": "Porteur du projet",
+    "summary": "Azur aménage le site industriel pour le projet de calcul.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_foncier",
+      "e_bail"
+    ]
+  },
+  {
+    "id": "rel_002",
+    "source_id": "nebius",
+    "target_id": "project_bethune",
+    "type": "Exploitant informatique",
+    "summary": "Nebius installe et exploite les matériels de calcul.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_foncier",
+      "e_nebius"
+    ]
+  },
+  {
+    "id": "rel_003",
+    "source_id": "azur",
+    "target_id": "nebius",
+    "type": "Partenariat technique",
+    "summary": "Azur aménage l’infrastructure pour son client Nebius.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_foncier",
+      "e_nebius"
+    ]
+  },
+  {
+    "id": "rel_004",
+    "source_id": "sig",
+    "target_id": "azur",
+    "type": "Bail / foncier",
+    "summary": "Bail signé le 26 mai 2025 selon la presse.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail"
+    ]
+  },
+  {
+    "id": "rel_005",
+    "source_id": "sig",
+    "target_id": "project_bethune",
+    "type": "Instruction administrative",
+    "summary": "Pétitionnaire de la modification du data center.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_ppve",
+      "e_apc"
+    ]
+  },
+  {
+    "id": "rel_006",
+    "source_id": "vannier",
+    "target_id": "azur",
+    "type": "Fonction professionnelle",
+    "summary": "Dirigeant et porte-parole du porteur.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_natran"
+    ]
+  },
+  {
+    "id": "rel_007",
+    "source_id": "unissart",
+    "target_id": "sig",
+    "type": "Fonction professionnelle",
+    "summary": "Chef de projet cité dans le reportage de 2025.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail"
+    ]
+  },
+  {
+    "id": "rel_008",
+    "source_id": "blackwell",
+    "target_id": "nebius",
+    "type": "Fonction professionnelle",
+    "summary": "Directeur de la communication cité lors de l’annonce.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_nebius"
+    ]
+  },
+  {
+    "id": "rel_009",
+    "source_id": "stelia",
+    "target_id": "azur",
+    "type": "Partenariat technique",
+    "summary": "Partenaire technique cité en septembre 2025.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_stelia"
+    ]
+  },
+  {
+    "id": "rel_010",
+    "source_id": "scarbrough",
+    "target_id": "stelia",
+    "type": "Fonction professionnelle",
+    "summary": "Représentant de Stelia dans le reportage.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_stelia"
+    ]
+  },
+  {
+    "id": "rel_011",
+    "source_id": "natran",
+    "target_id": "azur",
+    "type": "Raccordement gazier",
+    "summary": "Contrat de transport signé le 14 octobre, distinct de la consommation réelle.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_natran"
+    ]
+  },
+  {
+    "id": "rel_012",
+    "source_id": "meunier",
+    "target_id": "natran",
+    "type": "Fonction professionnelle",
+    "summary": "Directrice générale et signataire.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_natran"
+    ]
+  },
+  {
+    "id": "rel_013",
+    "source_id": "meunier",
+    "target_id": "vannier",
+    "type": "Raccordement gazier",
+    "summary": "Signataires du contrat selon la déclaration de Sandrine Meunier.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_natran"
+    ]
+  },
+  {
+    "id": "rel_014",
+    "source_id": "rte",
+    "target_id": "azur",
+    "type": "Raccordement électrique",
+    "summary": "Démarches en cours pour la future liaison ; pas de date ferme établie.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_rte"
+    ]
+  },
+  {
+    "id": "rel_015",
+    "source_id": "rte",
+    "target_id": "nebius",
+    "type": "Raccordement électrique",
+    "summary": "Nebius et Azur ont engagé les démarches citées par Le Monde.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_rte"
+    ]
+  },
+  {
+    "id": "rel_016",
+    "source_id": "enedis",
+    "target_id": "project_bethune",
+    "type": "Raccordement électrique",
+    "summary": "Postes existants cités pour l’alimentation initiale, sans autre précision.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_rte"
+    ]
+  },
+  {
+    "id": "rel_017",
+    "source_id": "prefecture",
+    "target_id": "sig",
+    "type": "Instruction administrative",
+    "summary": "PPVE puis inscription de l’APC du 27 octobre dans le registre.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_ppve",
+      "e_apc"
+    ]
+  },
+  {
+    "id": "rel_018",
+    "source_id": "prefecture",
+    "target_id": "project_bethune",
+    "type": "Instruction administrative",
+    "summary": "Modification d’installations ICPE ; contenu de l’APC à vérifier.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_ppve",
+      "e_apc"
+    ]
+  },
+  {
+    "id": "rel_019",
+    "source_id": "nfi",
+    "target_id": "project_bethune",
+    "type": "Facilitation territoriale",
+    "summary": "Agence décrit son accompagnement sur l’énergie et les interlocuteurs.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_support"
+    ]
+  },
+  {
+    "id": "rel_020",
+    "source_id": "nfi",
+    "target_id": "nebius",
+    "type": "Facilitation territoriale",
+    "summary": "Accompagnement de l’implantation de Nebius documenté.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_support"
+    ]
+  },
+  {
+    "id": "rel_021",
+    "source_id": "region",
+    "target_id": "project_bethune",
+    "type": "Facilitation territoriale",
+    "summary": "Mobilisation institutionnelle rapportée par NFI.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_support"
+    ]
+  },
+  {
+    "id": "rel_022",
+    "source_id": "businessfrance",
+    "target_id": "project_bethune",
+    "type": "Facilitation territoriale",
+    "summary": "Agence citée dans la coordination par NFI.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_support"
+    ]
+  },
+  {
+    "id": "rel_023",
+    "source_id": "cabbalr",
+    "target_id": "project_bethune",
+    "type": "Soutien",
+    "summary": "Agglomération salue reconversion et valorisation potentielle de chaleur.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_cabbalr"
+    ]
+  },
+  {
+    "id": "rel_024",
+    "source_id": "climactifs",
+    "target_id": "project_bethune",
+    "type": "Opposition documentée",
+    "summary": "Pétition et demande de débat public du collectif.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_petition",
+      "e_local"
+    ]
+  },
+  {
+    "id": "rel_025",
+    "source_id": "climactifs",
+    "target_id": "gacquerre",
+    "type": "Mention / demande de débat",
+    "summary": "Collectif adresse une demande au maire ; réponse non connue.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_mayor"
+    ]
+  },
+  {
+    "id": "rel_026",
+    "source_id": "helle",
+    "target_id": "climactifs",
+    "type": "Membre",
+    "summary": "Appartenance citée par Reporterre.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_local"
+    ]
+  },
+  {
+    "id": "rel_027",
+    "source_id": "helle",
+    "target_id": "project_bethune",
+    "type": "Opposition documentée",
+    "summary": "Critique environnementale et actions d’information.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_local"
+    ]
+  },
+  {
+    "id": "rel_028",
+    "source_id": "denis",
+    "target_id": "shift",
+    "type": "Membre",
+    "summary": "Appartenance citée par les reportages.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_climat"
+    ]
+  },
+  {
+    "id": "rel_029",
+    "source_id": "denis",
+    "target_id": "project_bethune",
+    "type": "Expertise / critique",
+    "summary": "Analyse critique du recours régulier au gaz.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_climat"
+    ]
+  },
+  {
+    "id": "rel_030",
+    "source_id": "shift",
+    "target_id": "project_bethune",
+    "type": "Expertise / critique",
+    "summary": "Critique attribuée à une membre ; pas une opposition institutionnelle générale.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_climat"
+    ]
+  },
+  {
+    "id": "rel_031",
+    "source_id": "welgryn",
+    "target_id": "dataforgood",
+    "type": "Fonction professionnelle",
+    "summary": "Coprésidente citée dans l’enquête.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_datagood"
+    ]
+  },
+  {
+    "id": "rel_032",
+    "source_id": "welgryn",
+    "target_id": "project_bethune",
+    "type": "Expertise / critique",
+    "summary": "Critique de la trajectoire fossile dans l’enquête sur Béthune.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_datagood"
+    ]
+  },
+  {
+    "id": "rel_033",
+    "source_id": "dataforgood",
+    "target_id": "hubblo",
+    "type": "Analyse / données",
+    "summary": "Cartographie conjointe citée dans l’article.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_datagood"
+    ]
+  },
+  {
+    "id": "rel_034",
+    "source_id": "hubblo",
+    "target_id": "project_bethune",
+    "type": "Analyse / données",
+    "summary": "Estimation hydrique attribuée à la cartographie.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_datagood",
+      "e_water"
+    ]
+  },
+  {
+    "id": "rel_035",
+    "source_id": "dataforgood",
+    "target_id": "project_bethune",
+    "type": "Analyse / données",
+    "summary": "Coauteur de la cartographie citée ; pas de consommation mesurée.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_datagood"
+    ]
+  },
+  {
+    "id": "rel_036",
+    "source_id": "nvidia",
+    "target_id": "nebius",
+    "type": "Fourniture technique",
+    "summary": "Équipements de calcul cités dans le reportage de décembre.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_nvidia"
+    ]
+  },
+  {
+    "id": "rel_037",
+    "source_id": "watts",
+    "target_id": "project_bethune",
+    "type": "Fonction professionnelle",
+    "summary": "Technicien du centre cité par ici Nord.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_watts"
+    ]
+  },
+  {
+    "id": "rel_038",
+    "source_id": "bridgestone",
+    "target_id": "project_bethune",
+    "type": "Ancien site industriel",
+    "summary": "Ancien occupant, sans rôle actuel documenté.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_bail",
+      "e_foncier"
+    ]
+  },
+  {
+    "id": "rel_039",
+    "source_id": "dahan",
+    "target_id": "project_bethune",
+    "type": "Facilitation territoriale",
+    "summary": "Rapporte une présentation de l’avancement aux partenaires publics.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_dahan"
+    ]
+  },
+  {
+    "id": "rel_040",
+    "source_id": "dahan",
+    "target_id": "blackwell",
+    "type": "Contexte territorial",
+    "summary": "Participation conjointe à une présentation, non contrat ou coalition.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_dahan"
+    ]
+  },
+  {
+    "id": "rel_041",
+    "source_id": "pitollet",
+    "target_id": "nfi",
+    "type": "Fonction professionnelle",
+    "summary": "Directeur général cité par L’Usine Nouvelle.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_region"
+    ]
+  },
+  {
+    "id": "rel_042",
+    "source_id": "laurence",
+    "target_id": "grdf",
+    "type": "Fonction professionnelle",
+    "summary": "Directrice citée par Reporterre.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_grdf"
+    ]
+  },
+  {
+    "id": "rel_043",
+    "source_id": "reporterre",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_relay"
+    ]
+  },
+  {
+    "id": "rel_044",
+    "source_id": "presse_lvdn",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_start"
+    ]
+  },
+  {
+    "id": "rel_045",
+    "source_id": "presse_monde",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_gaz"
+    ]
+  },
+  {
+    "id": "rel_046",
+    "source_id": "presse_ici",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_tech"
+    ]
+  },
+  {
+    "id": "rel_047",
+    "source_id": "presse_tribune",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_nebius"
+    ]
+  },
+  {
+    "id": "rel_048",
+    "source_id": "presse_nord",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_start"
+    ]
+  },
+  {
+    "id": "rel_049",
+    "source_id": "presse_smart",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_grdf"
+    ]
+  },
+  {
+    "id": "rel_050",
+    "source_id": "presse_dc",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_gaz"
+    ]
+  },
+  {
+    "id": "rel_051",
+    "source_id": "presse_usine",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_region"
+    ]
+  },
+  {
+    "id": "rel_052",
+    "source_id": "presse_micros",
+    "target_id": "project_bethune",
+    "type": "Source / couverture",
+    "summary": "Couverture documentaire du dossier ; pas d’alliance ni de soutien implicite.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_petition"
+    ]
+  },
+  {
+    "id": "rel_053",
+    "source_id": "manach",
+    "target_id": "reporterre",
+    "type": "Source / couverture",
+    "summary": "Relais social de la même enquête.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_relay"
+    ]
+  }
+]

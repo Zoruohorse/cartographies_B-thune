@@ -1,0 +1,401 @@
+[
+  {
+    "id": "e_bail",
+    "type": "documentary_summary",
+    "text": "Le bail signé le 26 mai 2025 entre Azur et SIG concerne un bâtiment de l’ancienne usine ; le reportage du 12 septembre cite François Unissart (SIG), Dan Scarbrough (Stelia) et Emmanuel Vannier. SIG est présenté comme propriétaire/aménageur.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_foncier",
+    "type": "documentary_summary",
+    "text": "L’aménagement réutilise environ 26 000 m² de bâtiment industriel ; le site industriel plus large n’est pas assimilable à la seule surface occupée. Azur aménage les locaux et Nebius exploite le matériel de calcul.",
+    "source_id": "s05",
+    "source_ids": [
+      "s05",
+      "s06",
+      "s11",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_stelia",
+    "type": "documentary_summary",
+    "text": "Stelia, bureau d’études britannique spécialisé en IA, intervient comme partenaire technique d’Azur selon le reportage de septembre 2025 ; Dan Scarbrough commente l’adaptation du bâtiment.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_initial",
+    "type": "documentary_summary",
+    "text": "En septembre 2025, 45 MW existants, 38,5 MW envisagés pour Azur et 260 MW supplémentaires demandés étaient annoncés ; ils décrivent un scénario ancien et ne s’additionnent pas avec la cible ultérieure de 240 MW.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_nebius",
+    "type": "documentary_summary",
+    "text": "Nebius annonce le 12 février 2026 une cible de 240 MW, 120 MW visés fin 2026 et 240 MW fin 2027 ; Tom Blackwell explique le choix de la France. Le communiqué Nebius du 31 mars confirme la cible française, sans garantie du calendrier.",
+    "source_id": "s14",
+    "source_ids": [
+      "s14",
+      "p_nebius"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_nfi",
+    "type": "documentary_summary",
+    "text": "Nord France Invest présente une trajectoire d’environ 27 MW, puis 120 MW en 2026, puis 240 MW en 2027/2028. Ces valeurs sont des capacités visées, pas des mesures de consommation ni des garanties de raccordement.",
+    "source_id": "s11",
+    "source_ids": [
+      "s11"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_support",
+    "type": "documentary_summary",
+    "text": "Nord France Invest décrit son accompagnement et la mobilisation des services de l’État, de la Région, de Business France et de l’agglomération pour coordonner les échanges, en particulier sur l’énergie ; aucune autorisation n’en découle.",
+    "source_id": "s11",
+    "source_ids": [
+      "s11"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_region",
+    "type": "documentary_summary",
+    "text": "L’Usine Nouvelle présente Béthune parmi les réindustrialisations numériques régionales et évoque un investissement potentiel de 8 Md€. Yann Pitollet décrit la stratégie foncière collective. La mobilisation du Douaisis concerne un dossier distinct.",
+    "source_id": "s13",
+    "source_ids": [
+      "s13",
+      "s12"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_ppve",
+    "type": "documentary_summary",
+    "text": "La préfecture annonce une participation du public par voie électronique du 26 août au 9 septembre 2026 sur la modification d’un data center, dossier présenté par SIG Reverse Industry. Le dossier répertorie aussi une décision de cas par cas du 4 décembre 2025, dont le dispositif n’a pas été relu. Il ne s’agit pas d’une enquête CNDP ni d’un permis de construire.",
+    "source_id": "p_pref",
+    "source_ids": [
+      "p_pref",
+      "s10",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_apc",
+    "type": "documentary_summary",
+    "text": "Le registre préfectoral recense un arrêté de prescriptions complémentaires du 27 octobre 2026 concernant SIG Reverse Industry à Béthune, publié le 28 octobre. Son texte intégral et ses prescriptions n’ont pas pu être lus.",
+    "source_id": "p_apc",
+    "source_ids": [
+      "p_apc",
+      "p_pref"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_natran",
+    "type": "documentary_summary",
+    "text": "Sandrine Meunier, directrice générale de NaTran, annonce avoir signé le 14 octobre avec Emmanuel Vannier le contrat de transport de gaz destiné au centre de Nebius, pour produire de l’électricité en attente du raccordement électrique, puis apporter une solution de secours.",
+    "source_id": "p_natran",
+    "source_ids": [
+      "p_natran",
+      "s03",
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_gaz",
+    "type": "documentary_summary",
+    "text": "Le Monde rapporte jusqu’à 30 % des besoins électriques couverts au gaz et, en phase initiale, quinze groupes pour une puissance électrique maximale totale de 19 MW. DCMag reprend le dossier mais sa formulation peut laisser croire à 19 MW par groupe : cette lecture n’est pas retenue.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s02"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_gasmax",
+    "type": "documentary_summary",
+    "text": "Les documents du promoteur cités par Reporterre prévoient 350 à 1 200 GWh/an de gaz selon le scénario, jusqu’à environ 230 000 tCO₂/an selon l’enquête ; le plafond suppose un fonctionnement élevé et ne décrit pas une consommation mesurée. Les 75 000 tCO₂/an de la première phase sont également des estimations rapportées.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_rte",
+    "type": "documentary_summary",
+    "text": "Azur et Nebius ont engagé des démarches avec RTE pour une nouvelle liaison à haute tension à l’horizon annoncé de 2030. Les postes existants RTE et Enedis sont cités pour l’alimentation initiale. La date de mise en service ferme et la puissance contractualisée ne sont pas établies.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s10",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_rte_deny",
+    "type": "documentary_summary",
+    "text": "Reporterre rapporte que RTE conteste avoir demandé à Azur de conserver les groupes gaz pour l’ajustement du réseau. Le Monde cite RTE sur la saturation contractuelle, non physique, des files et le projet de prioriser les dossiers mûrs. Aucun soutien de RTE à l’usage fossile ne peut en être déduit.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_grdf",
+    "type": "documentary_summary",
+    "text": "GRDF a communiqué environ 60 études et cinq contrats nationaux au Monde. NaTran rapporte environ dix sollicitations entre 2025 et 2026 ; Béthune est un contrat de transport, distinct des cinq contrats de distribution. L’enquête Reporterre cite aussi Laurence Poirier-Dietz, directrice de GRDF, sur les contraintes de fourniture du réseau de distribution. Les décomptes ne prouvent ni les usages effectifs ni un nombre de centres alimentés au gaz.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s04",
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_climat",
+    "type": "documentary_summary",
+    "text": "Pauline Denis (The Shift Project) alerte sur le déplacement des besoins électriques vers le gaz à cause des délais de raccordement : le cas de Béthune dépasse le secours exceptionnel. Elle demande une planification compatible avec les objectifs climatiques.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_datagood",
+    "type": "documentary_summary",
+    "text": "Reporterre attribue à Lou Welgryn, coprésidente de Data for Good, une critique de la trajectoire fossile. L’article cite une estimation issue de la cartographie Hubblo / Data for Good d’environ 5,94 millions de m³ d’eau annuels ; méthodologie non vérifiée et consommation non mesurée.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_local",
+    "type": "documentary_summary",
+    "text": "Reporterre cite Brigitte Helle, ancienne conseillère municipale écologiste et membre de Citoyens Clim’actifs, qui critique l’impact climatique et décrit des distributions de tracts. Ce sont des prises de position individuelles ou associatives, pas un sondage local.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_petition",
+    "type": "documentary_summary",
+    "text": "Le collectif Citoyens Clim’actifs des 100 communes lance le 16 novembre une pétition opposée au projet et demande un débat public. Le podcast du 10 novembre confirme ses préoccupations ; la publication du 27 octobre interpelle le maire sans établir sa réponse.",
+    "source_id": "p_petition",
+    "source_ids": [
+      "p_petition",
+      "p_radio",
+      "p_bsky",
+      "s06"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_cabbalr",
+    "type": "documentary_summary",
+    "text": "La Voix du Nord et Reporterre rapportent les préoccupations autour du projet ; Reporterre rapporte que l’agglomération salue la réutilisation de la friche et les perspectives de valorisation thermique. La position positive porte sur ces bénéfices, pas nécessairement sur les moteurs gaz.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s11"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_tech",
+    "type": "documentary_summary",
+    "text": "Le reportage de décembre décrit une ligne existante de 90 kV, un système de refroidissement liquide et des refroidisseurs secs selon le promoteur, des travaux simultanés et la seconde salle en cours d’aménagement. Les quantités d’eau et performances effectives restent à établir.",
+    "source_id": "s07",
+    "source_ids": [
+      "s07",
+      "s06",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_heat",
+    "type": "documentary_summary",
+    "text": "Le promoteur annonce des valorisations de chaleur pour le reste du bâtiment, le rechapage de pneus voisin et une éventuelle serre ; aucun contrat de chaleur ni bilan de récupération effective n’est établi dans le corpus.",
+    "source_id": "s07",
+    "source_ids": [
+      "s07",
+      "s15",
+      "s06"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_water",
+    "type": "documentary_summary",
+    "text": "Le promoteur estimait en 2025 environ 10 000 m³/an, tandis que Reporterre cite en 2026 un modèle externe à environ 5,94 millions de m³/an. Périmètres, phases et hypothèses non harmonisés ; ne pas retenir l’un comme mesure ou en déduire une contradiction résolue.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15",
+      "s10",
+      "s07"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_start",
+    "type": "documentary_summary",
+    "text": "La Voix du Nord du 7 décembre rapporte des serveurs mis en service depuis juillet, encore en test et non encore accessibles aux clients à cette date. Les reportages du 8 et 9 décembre indiquent une première salle de 60 MW en fonctionnement et une seconde en aménagement. Ces constats ne prouvent pas 60 MW soutenus ou commercialement livrés.",
+    "source_id": "s09",
+    "source_ids": [
+      "s09",
+      "s06",
+      "s05",
+      "s07"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_finance",
+    "type": "documentary_summary",
+    "text": "Les montants évoqués évoluent d’un investissement de chantier de 1,5 Md€ en 2025 à 8 Md€ annoncés, voire 16 Md€ à terme dans la presse de décembre. Les périmètres et engagements financiers ne sont pas comparables ; aucune ventilation auditée n’est disponible.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15",
+      "s09",
+      "s05",
+      "s13"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_jobs",
+    "type": "documentary_summary",
+    "text": "Une trentaine d’emplois pérennes étaient évoqués en 2025. Une publication d’Alexis Dahan évoque plus de 50 emplois permanents et jusqu’à 1 000 en incluant les phases de travaux. Ce sont des annonces, non des emplois vérifiés ou des créations nettes.",
+    "source_id": "s15",
+    "source_ids": [
+      "s15",
+      "p_dahan"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_nvidia",
+    "type": "documentary_summary",
+    "text": "Selon le résumé du reportage de La Voix du Nord du 8 décembre, les équipements de calcul sont fournis par Nvidia ; aucun nombre de GPU effectivement en service ni position politique du fournisseur n’est établi.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_watts",
+    "type": "documentary_summary",
+    "text": "Un technicien senior, Jason Watts, décrit l’ampleur du câblage et de l’équipe dans le reportage ici Nord. Il ne formule pas de position sur l’implantation.",
+    "source_id": "s07",
+    "source_ids": [
+      "s07"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_relay",
+    "type": "documentary_summary",
+    "text": "Reporterre et un relais LinkedIn d’Erwan Manac’h mettent en cause le recours aux énergies fossiles et la transparence de la filière. Ce relais réutilise la même enquête ; il n’est pas une preuve indépendante de ses chiffres.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s08"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_gasbio",
+    "type": "documentary_summary",
+    "text": "Emmanuel Vannier dit négocier un approvisionnement en biogaz et prévoir un traitement des fumées. NaTran évoque l’évolution du biométhane régional. Ni approvisionnement contractualisé en biogaz, ni technologie effectivement déployée ne sont établis.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "p_natran"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_mayor",
+    "type": "documentary_summary",
+    "text": "Selon une publication de Clim’actifs relayée par Bluenews, l’association sollicite le maire de Béthune pour un débat public le 27 octobre. Son avis et sa réponse ne sont pas documentés dans le corpus.",
+    "source_id": "p_bsky",
+    "source_ids": [
+      "p_bsky"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_press",
+    "type": "documentary_summary",
+    "text": "Les médias recensés informent sur l’avancement et/ou le débat énergétique. Une couverture journalistique n’est pas en elle-même un soutien ou une opposition au projet.",
+    "source_id": "s02",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s09",
+      "s10",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "p_radio"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_dahan",
+    "type": "documentary_summary",
+    "text": "Alexis Dahan rapporte avoir présenté l’avancement du site avec Andrey Korolenko et Tom Blackwell aux partenaires Région et Agglo. Son rôle exact n’est pas précisé par la source retenue ; le post ne permet pas de confirmer les capacités livrées.",
+    "source_id": "p_dahan",
+    "source_ids": [
+      "p_dahan"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_douaisis",
+    "type": "documentary_summary",
+    "text": "Le reportage sur Noyelles-sous-Bellonne et le poste RTE desservant Brebières/Corbehem décrit une contestation distincte. Ne pas transférer ces acteurs ou griefs à Béthune.",
+    "source_id": "s12",
+    "source_ids": [
+      "s12"
+    ],
+    "source_status": "qualified"
+  }
+]

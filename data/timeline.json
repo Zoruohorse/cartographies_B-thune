@@ -1,0 +1,993 @@
+[
+  {
+    "id": "timeline_azur",
+    "actor_id": "azur",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_foncier",
+      "e_natran",
+      "e_gaz",
+      "e_heat",
+      "e_gasbio"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Développe la reconversion, défend un appoint gazier transitoire et la valorisation de chaleur ; cible 240 MW annoncée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_vannier",
+    "actor_id": "vannier",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_initial",
+      "e_natran",
+      "e_gasbio",
+      "e_heat"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Explique le choix de la friche et défend le gaz comme complément temporaire, puis appoint ; annonce biogaz et réemploi de chaleur.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_nebius",
+    "actor_id": "nebius",
+    "event_type": "first_documented_appearance",
+    "date": "2026-02-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s14"
+    ],
+    "evidence_ids": [
+      "e_nebius",
+      "e_nfi",
+      "e_foncier",
+      "e_start"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Porte le déploiement des équipements de calcul et annonce une capacité cible de 240 MW ; calendrier effectif à vérifier.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_blackwell",
+    "actor_id": "blackwell",
+    "event_type": "first_documented_appearance",
+    "date": "2026-02-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s14"
+    ],
+    "evidence_ids": [
+      "e_nebius",
+      "e_dahan"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Explique le choix de la France dans le cadre de la stratégie de développement de Nebius.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_sig",
+    "actor_id": "sig",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "neutral",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_ppve",
+      "e_apc"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Le bail avec Azur et le dépôt du dossier sont documentés. Aucune position autonome sur le recours au gaz n’est établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_unissart",
+    "actor_id": "unissart",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_initial"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Décrit la capacité électrique préexistante et le contrat des entreprises déjà implantées ; pas d’avis politique attribué.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_stelia",
+    "actor_id": "stelia",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "neutral",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_stelia"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Partenaire technique d’Azur dans le reportage 2025, sans position environnementale ou politique autonome établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_scarbrough",
+    "actor_id": "scarbrough",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_stelia"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Juge le bâtiment particulièrement adapté aux infrastructures IA ; avis limité à la configuration technique.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_natran",
+    "actor_id": "natran",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_natran",
+      "e_grdf",
+      "e_gasbio"
+    ],
+    "confidence": "high",
+    "date_basis": "Première publication datée retenue (4 décembre) ; déclaration de signature du 14 octobre non datée en publication.",
+    "summary": "Contrat signé avec Azur le 14 octobre selon sa DG ; défend la complémentarité et le rôle de secours du gaz. Pas de preuve de consommation effective.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_meunier",
+    "actor_id": "meunier",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "p_natran",
+      "s03",
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_natran",
+      "e_gasbio"
+    ],
+    "confidence": "high",
+    "date_basis": "Date de publication exploitable non établie.",
+    "summary": "Déclare avoir signé le contrat le 14 octobre 2026 et présente le gaz comme solution transitoire puis de secours.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_rte",
+    "actor_id": "rte",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "neutral",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_initial",
+      "e_rte",
+      "e_rte_deny"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Démarches de raccordement citées dès 2025 ; RTE conteste avoir demandé le maintien des moteurs gaz. Le calendrier 2030 est rapporté, pas garanti.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_enedis",
+    "actor_id": "enedis",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_rte"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Postes existants cités dans le dossier rapporté ; modalités de son intervention et position propre non documentées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_grdf",
+    "actor_id": "grdf",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Études et contrats nationaux rapportés, sans contrat de distribution identifié pour Béthune. Le contrat local relève de NaTran.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_prefecture",
+    "actor_id": "prefecture",
+    "event_type": "first_documented_appearance",
+    "date": "2026-08-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "p_pref"
+    ],
+    "evidence_ids": [
+      "e_ppve",
+      "e_apc"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "A ouvert la PPVE et répertorie l’APC du 27 octobre. Une décision administrative n’est pas une adhésion politique ; texte intégral à examiner.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_nfi",
+    "actor_id": "nfi",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "favorable",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_support",
+      "e_nfi"
+    ],
+    "confidence": "high",
+    "date_basis": "Page publiée le 3 juin, actualisée le 7 décembre ; date du contenu précis non établie. Retient la version datée récente.",
+    "summary": "Présente Béthune comme projet stratégique et facilite les échanges avec opérateurs et institutions.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_region",
+    "actor_id": "region",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_support",
+      "e_dahan"
+    ],
+    "confidence": "medium",
+    "date_basis": "Page institutionnelle actualisée le 7 décembre ; date du passage précis non établie.",
+    "summary": "Mobilisation institutionnelle rapportée par Nord France Invest ; aucun avis individuel d’élu ou approbation réglementaire déduit.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_businessfrance",
+    "actor_id": "businessfrance",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_support"
+    ],
+    "confidence": "medium",
+    "date_basis": "Page institutionnelle actualisée le 7 décembre ; date du passage précis non établie.",
+    "summary": "Citée dans la coordination de l’implantation par Nord France Invest, sans prise de position autonome détaillée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_cabbalr",
+    "actor_id": "cabbalr",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "favorable",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_cabbalr",
+      "e_support"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Salue la reconversion industrielle et le potentiel de réemploi de la chaleur ; pas de soutien spécifique aux groupes gaz établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gacquerre",
+    "actor_id": "gacquerre",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "unknown",
+    "source_ids": [
+      "p_bsky"
+    ],
+    "evidence_ids": [
+      "e_mayor"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Le collectif lui adresse une demande de débat le 27 octobre ; réponse et avis personnel non documentés.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_climactifs",
+    "actor_id": "climactifs",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "p_bsky"
+    ],
+    "evidence_ids": [
+      "e_petition",
+      "e_local"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Opposition à l’implantation ; demande de débat public, pétition du 16 novembre, information locale sur les enjeux climatiques et hydriques.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_helle",
+    "actor_id": "helle",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_local"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Critique l’impact climatique ; mène des actions d’information avec le collectif selon Reporterre.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_shift",
+    "actor_id": "shift",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "experts",
+    "stance": "opposed",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_climat"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Une membre alerte sur le recours gazier de Béthune et la compatibilité des trajectoires IA et climatiques. Pas d’opposition générale à tout projet déduite.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_denis",
+    "actor_id": "denis",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "experts",
+    "stance": "opposed",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_climat"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Critique le basculement du secours vers la production courante au gaz et appelle à une planification cohérente avec les objectifs climatiques.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_dataforgood",
+    "actor_id": "dataforgood",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "experts",
+    "stance": "opposed",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_datagood"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Sa coprésidente critique la trajectoire fossile de la filière ; association coauteure d’une modélisation de l’eau citée, non vérifiée ici.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_welgryn",
+    "actor_id": "welgryn",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "experts",
+    "stance": "opposed",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_datagood"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Exprime une critique de l’essor du gaz dans les data centers ; aucune opposition à l’ensemble du numérique n’est inférée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_hubblo",
+    "actor_id": "hubblo",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "experts",
+    "stance": "unknown",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_datagood",
+      "e_water"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Sa cartographie avec Data for Good est citée pour une estimation d’eau ; pas de prise de position propre établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_nvidia",
+    "actor_id": "nvidia",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-08",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s06"
+    ],
+    "evidence_ids": [
+      "e_nvidia"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Matériel cité par La Voix du Nord, sans preuve de capacité d’exploitation mesurée ni avis sur l’implantation.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_watts",
+    "actor_id": "watts",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s07"
+    ],
+    "evidence_ids": [
+      "e_watts"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Décrit le câblage et les travaux ; pas de prise de position sur les controverses.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_bridgestone",
+    "actor_id": "bridgestone",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_foncier"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Ancienne activité pneumatique ; aucun rôle dans le développement actuel déduit de l’occupation historique.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_reporterre",
+    "actor_id": "reporterre",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_relay",
+      "e_gasmax",
+      "e_local"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Enquête critique sur le gaz et les impacts ; la fonction médiatique ne vaut pas une opposition politique attribuée.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_manach",
+    "actor_id": "manach",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s08"
+    ],
+    "evidence_ids": [
+      "e_relay"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Relais social de l’enquête du média, non preuve indépendante.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_lvdn",
+    "actor_id": "presse_lvdn",
+    "event_type": "first_documented_appearance",
+    "date": "2025-09-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_bail",
+      "e_start",
+      "e_tech",
+      "e_petition"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Reportages de septembre 2025 et décembre 2026 sur les acteurs, les étapes et la pétition.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_monde",
+    "actor_id": "presse_monde",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-22",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s03"
+    ],
+    "evidence_ids": [
+      "e_gaz",
+      "e_grdf",
+      "e_rte_deny"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Enquête sur le recours gazier et les déclarations des gestionnaires de réseau.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_ici",
+    "actor_id": "presse_ici",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s07"
+    ],
+    "evidence_ids": [
+      "e_tech",
+      "e_watts",
+      "e_douaisis"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Reportage sur Béthune et un dossier distinct dans le Douaisis.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_dahan",
+    "actor_id": "dahan",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "p_dahan",
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_dahan",
+      "e_jobs"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date de publication exploitable non établie.",
+    "summary": "Salue la réindustrialisation et rapporte les emplois annoncés ; date de publication non établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_presse_tribune",
+    "actor_id": "presse_tribune",
+    "event_type": "first_documented_appearance",
+    "date": "2026-02-12",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s14"
+    ],
+    "evidence_ids": [
+      "e_nebius"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Documente l’annonce de Nebius en février 2026.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_nord",
+    "actor_id": "presse_nord",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-09",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s05"
+    ],
+    "evidence_ids": [
+      "e_start",
+      "e_foncier"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Rapporte les travaux et les capacités annoncées ; reprise/corroboration locale à distinguer d’un nouveau jalon.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_smart",
+    "actor_id": "presse_smart",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-22",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s04"
+    ],
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Clarifie les chiffres des gestionnaires de gaz et les limites des décomptes.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_dc",
+    "actor_id": "presse_dc",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s03",
+      "s02"
+    ],
+    "evidence_ids": [
+      "e_gaz"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date de publication exploitable non établie.",
+    "summary": "Relais du Monde ; une formulation ambiguë sur 19 MW est corrigée au regard de la source initiale.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_usine",
+    "actor_id": "presse_usine",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s13",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_region"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date de publication exploitable non établie.",
+    "summary": "Traite la stratégie régionale, la reconversion et les projets voisins.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_presse_micros",
+    "actor_id": "presse_micros",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "p_radio"
+    ],
+    "evidence_ids": [
+      "e_petition"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Documente la prise de parole du collectif local via une notice de podcast.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_pitollet",
+    "actor_id": "pitollet",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s13",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_region"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date de publication exploitable non établie.",
+    "summary": "Explique la stratégie régionale d’accueil des data centers, sans position autonome précise sur Béthune dans sa citation.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_laurence",
+    "actor_id": "laurence",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s10"
+    ],
+    "evidence_ids": [
+      "e_grdf"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée parmi les preuves retenues ; ne vaut pas première apparition réelle.",
+    "summary": "Évoque les contraintes d’accès au réseau de distribution en général ; aucun avis spécifique sur Béthune déduit.",
+    "is_aggregate": false,
+    "is_media": false
+  }
+]

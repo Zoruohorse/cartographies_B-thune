@@ -1,0 +1,530 @@
+[
+  {
+    "id": "project_bethune",
+    "name": "Data center IA de Béthune",
+    "short_name": "Data center Béthune",
+    "description": "Reconversion de l’ancien site Bridgestone par Azur Datacenter pour Nebius ; montée en puissance visée de 240 MW. Premiers serveurs et première salle rapportés en service/test, travaux en cours.",
+    "categories": [
+      "project"
+    ],
+    "roles": [
+      "Projet central"
+    ]
+  },
+  {
+    "id": "azur",
+    "name": "Azur Datacenter",
+    "short_name": "Azur Datacenter",
+    "description": "Aménageur et porteur technique du site",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Aménageur et porteur technique du site"
+    ]
+  },
+  {
+    "id": "vannier",
+    "name": "Emmanuel Vannier",
+    "short_name": "E. Vannier",
+    "description": "Président / dirigeant d’Azur Datacenter",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Président / dirigeant d’Azur Datacenter"
+    ]
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius",
+    "short_name": "Nebius",
+    "description": "Client et opérateur cloud IA du site",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Client et opérateur cloud IA du site"
+    ]
+  },
+  {
+    "id": "blackwell",
+    "name": "Tom Blackwell",
+    "short_name": "T. Blackwell",
+    "description": "Directeur de la communication de Nebius",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Directeur de la communication de Nebius"
+    ]
+  },
+  {
+    "id": "sig",
+    "name": "SIG Reverse Industry (SIG)",
+    "short_name": "SIG Reverse Industry",
+    "description": "Propriétaire/aménageur foncier cité ; pétitionnaire de la modification ICPE",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Propriétaire/aménageur foncier cité ; pétitionnaire de la modification ICPE"
+    ]
+  },
+  {
+    "id": "unissart",
+    "name": "François Unissart",
+    "short_name": "F. Unissart",
+    "description": "Chef de projet SIG (reportage 2025)",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Chef de projet SIG (reportage 2025)"
+    ]
+  },
+  {
+    "id": "stelia",
+    "name": "Stelia",
+    "short_name": "Stelia",
+    "description": "Bureau d’études britannique partenaire cité",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Bureau d’études britannique partenaire cité"
+    ]
+  },
+  {
+    "id": "scarbrough",
+    "name": "Dan Scarbrough",
+    "short_name": "D. Scarbrough",
+    "description": "Représentant de Stelia cité dans la presse",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Représentant de Stelia cité dans la presse"
+    ]
+  },
+  {
+    "id": "natran",
+    "name": "NaTran (ex-GRTgaz)",
+    "short_name": "NaTran",
+    "description": "Gestionnaire du réseau de transport de gaz",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Gestionnaire du réseau de transport de gaz"
+    ]
+  },
+  {
+    "id": "meunier",
+    "name": "Sandrine Meunier",
+    "short_name": "S. Meunier",
+    "description": "Directrice générale de NaTran",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Directrice générale de NaTran"
+    ]
+  },
+  {
+    "id": "rte",
+    "name": "RTE",
+    "short_name": "RTE",
+    "description": "Gestionnaire du réseau de transport d’électricité",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Gestionnaire du réseau de transport d’électricité"
+    ]
+  },
+  {
+    "id": "enedis",
+    "name": "Enedis",
+    "short_name": "Enedis",
+    "description": "Gestionnaire du réseau de distribution d’électricité",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Gestionnaire du réseau de distribution d’électricité"
+    ]
+  },
+  {
+    "id": "grdf",
+    "name": "GRDF",
+    "short_name": "GRDF",
+    "description": "Gestionnaire du réseau de distribution de gaz — contexte national",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Gestionnaire du réseau de distribution de gaz — contexte national"
+    ]
+  },
+  {
+    "id": "prefecture",
+    "name": "Préfecture du Pas-de-Calais",
+    "short_name": "Préfecture 62",
+    "description": "Autorité organisatrice de la PPVE et du suivi ICPE",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Autorité organisatrice de la PPVE et du suivi ICPE"
+    ]
+  },
+  {
+    "id": "nfi",
+    "name": "Nord France Invest",
+    "short_name": "Nord France Invest",
+    "description": "Agence d’attractivité et de promotion économique",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Agence d’attractivité et de promotion économique"
+    ]
+  },
+  {
+    "id": "region",
+    "name": "Région Hauts-de-France",
+    "short_name": "Région HDF",
+    "description": "Collectivité citée dans l’accompagnement territorial",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Collectivité citée dans l’accompagnement territorial"
+    ]
+  },
+  {
+    "id": "businessfrance",
+    "name": "Business France",
+    "short_name": "Business France",
+    "description": "Agence nationale d’attractivité",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Agence nationale d’attractivité"
+    ]
+  },
+  {
+    "id": "cabbalr",
+    "name": "Agglo Béthune-Bruay, Artois-Lys Romane",
+    "short_name": "Agglo Béthune-Bruay",
+    "description": "Communauté d’agglomération (CABBALR)",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Communauté d’agglomération (CABBALR)"
+    ]
+  },
+  {
+    "id": "gacquerre",
+    "name": "M. Gacquerre, maire de Béthune",
+    "short_name": "Maire de Béthune",
+    "description": "Élu destinataire d’une demande de débat public",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Élu destinataire d’une demande de débat public"
+    ]
+  },
+  {
+    "id": "climactifs",
+    "name": "Citoyens Clim’actifs des 100 communes",
+    "short_name": "Clim’actifs",
+    "description": "Collectif / association locale",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Collectif / association locale"
+    ]
+  },
+  {
+    "id": "helle",
+    "name": "Brigitte Helle",
+    "short_name": "B. Helle",
+    "description": "Ancienne conseillère municipale, membre de Clim’actifs",
+    "categories": [
+      "opposants"
+    ],
+    "roles": [
+      "Ancienne conseillère municipale, membre de Clim’actifs"
+    ]
+  },
+  {
+    "id": "shift",
+    "name": "The Shift Project",
+    "short_name": "The Shift Project",
+    "description": "Think tank de la transition énergétique",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Think tank de la transition énergétique"
+    ]
+  },
+  {
+    "id": "denis",
+    "name": "Pauline Denis",
+    "short_name": "P. Denis",
+    "description": "Ingénieure et membre du Shift Project",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Ingénieure et membre du Shift Project"
+    ]
+  },
+  {
+    "id": "dataforgood",
+    "name": "Data for Good",
+    "short_name": "Data for Good",
+    "description": "Association de données d’intérêt général",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Association de données d’intérêt général"
+    ]
+  },
+  {
+    "id": "welgryn",
+    "name": "Lou Welgryn",
+    "short_name": "L. Welgryn",
+    "description": "Coprésidente de Data for Good citée",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Coprésidente de Data for Good citée"
+    ]
+  },
+  {
+    "id": "hubblo",
+    "name": "Hubblo",
+    "short_name": "Hubblo",
+    "description": "Cabinet d’étude et modélisation",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Cabinet d’étude et modélisation"
+    ]
+  },
+  {
+    "id": "nvidia",
+    "name": "Nvidia",
+    "short_name": "Nvidia",
+    "description": "Fournisseur d’équipements de calcul rapporté",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Fournisseur d’équipements de calcul rapporté"
+    ]
+  },
+  {
+    "id": "watts",
+    "name": "Jason Watts",
+    "short_name": "J. Watts",
+    "description": "Technicien senior cité dans un reportage",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Technicien senior cité dans un reportage"
+    ]
+  },
+  {
+    "id": "bridgestone",
+    "name": "Bridgestone",
+    "short_name": "Bridgestone",
+    "description": "Ancien occupant industriel du site",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Ancien occupant industriel du site"
+    ]
+  },
+  {
+    "id": "reporterre",
+    "name": "Reporterre",
+    "short_name": "Reporterre",
+    "description": "Média environnemental",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média environnemental"
+    ]
+  },
+  {
+    "id": "manach",
+    "name": "Erwan Manac’h",
+    "short_name": "E. Manac’h",
+    "description": "Journaliste ; relais de Reporterre",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Journaliste ; relais de Reporterre"
+    ]
+  },
+  {
+    "id": "presse_lvdn",
+    "name": "La Voix du Nord",
+    "short_name": "La Voix du Nord",
+    "description": "Média régional",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média régional"
+    ]
+  },
+  {
+    "id": "presse_monde",
+    "name": "Le Monde",
+    "short_name": "Le Monde",
+    "description": "Média national",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média national"
+    ]
+  },
+  {
+    "id": "presse_ici",
+    "name": "ici Nord",
+    "short_name": "ici Nord",
+    "description": "Média de service public régional",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média de service public régional"
+    ]
+  },
+  {
+    "id": "dahan",
+    "name": "Alexis Dahan",
+    "short_name": "A. Dahan",
+    "description": "Auteur d’une déclaration sur la présentation du site",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Auteur d’une déclaration sur la présentation du site"
+    ]
+  },
+  {
+    "id": "presse_tribune",
+    "name": "La Tribune",
+    "short_name": "La Tribune",
+    "description": "Média économique",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média économique"
+    ]
+  },
+  {
+    "id": "presse_nord",
+    "name": "Nord Littoral",
+    "short_name": "Nord Littoral",
+    "description": "Média régional",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média régional"
+    ]
+  },
+  {
+    "id": "presse_smart",
+    "name": "Les Smart Grids",
+    "short_name": "Les Smart Grids",
+    "description": "Média spécialisé",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média spécialisé"
+    ]
+  },
+  {
+    "id": "presse_dc",
+    "name": "DCMag",
+    "short_name": "DCMag",
+    "description": "Média spécialisé",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média spécialisé"
+    ]
+  },
+  {
+    "id": "presse_usine",
+    "name": "L’Usine Nouvelle",
+    "short_name": "L’Usine Nouvelle",
+    "description": "Média économique et industriel",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média économique et industriel"
+    ]
+  },
+  {
+    "id": "presse_micros",
+    "name": "Micros-Rebelles",
+    "short_name": "Micros-Rebelles",
+    "description": "Radio associative régionale",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Radio associative régionale"
+    ]
+  },
+  {
+    "id": "pitollet",
+    "name": "Yann Pitollet",
+    "short_name": "Y. Pitollet",
+    "description": "Directeur général de Nord France Invest cité",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Directeur général de Nord France Invest cité"
+    ]
+  },
+  {
+    "id": "laurence",
+    "name": "Laurence Poirier-Dietz",
+    "short_name": "L. Poirier-Dietz",
+    "description": "Directrice de GRDF citée dans l’enquête",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Directrice de GRDF citée dans l’enquête"
+    ]
+  }
+]

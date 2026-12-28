@@ -1,0 +1,340 @@
+{
+  "project_status": "Au 28 décembre 2026 : chantier en cours ; premières salles et serveurs rapportés en fonctionnement/test. Contrat NaTran signé le 14 octobre ; PPVE achevée, APC du 27 octobre répertorié. Cible 240 MW, raccordement RTE annoncé vers 2030, non confirmé contractuellement.",
+  "project_summary": "Reconversion industrielle pour des capacités de calcul IA ; débat sur l’appoint gazier, l’eau, la chaleur et le dialogue local.",
+  "fact_sheet": [
+    {
+      "id": "f01",
+      "label": "Site",
+      "value": "Ancien site Bridgestone – Béthune",
+      "qualifier": "Reconversion industrielle ; environ 26 000 m² de bâtiment loué selon la presse.",
+      "evidence_ids": [
+        "e_bail",
+        "e_foncier"
+      ]
+    },
+    {
+      "id": "f02",
+      "label": "Porteur et client",
+      "value": "Azur Datacenter / Nebius",
+      "qualifier": "Aménagement par Azur, exploitation informatique par Nebius.",
+      "evidence_ids": [
+        "e_foncier",
+        "e_nebius"
+      ]
+    },
+    {
+      "id": "f03",
+      "label": "Capacité cible",
+      "value": "240 MW",
+      "qualifier": "Cible de puissance électrique à terme annoncée, pas de MW IT certifiés.",
+      "evidence_ids": [
+        "e_nebius",
+        "e_nfi"
+      ]
+    },
+    {
+      "id": "f04",
+      "label": "Phase initiale",
+      "value": "60 MW rapportés en décembre",
+      "qualifier": "Salle annoncée en service ; serveurs encore en test au 7 décembre. Puissance réellement consommée et disponibilité client inconnues.",
+      "evidence_ids": [
+        "e_start"
+      ]
+    },
+    {
+      "id": "f05",
+      "label": "Calendrier",
+      "value": "120 MW visés fin 2026 ; 240 MW en 2027/2028",
+      "qualifier": "Prévisions divergentes et évolutives, pas un calendrier contractualisé.",
+      "evidence_ids": [
+        "e_nebius",
+        "e_nfi"
+      ]
+    },
+    {
+      "id": "f06",
+      "label": "Raccordement électrique",
+      "value": "Horizon 2030 rapporté",
+      "qualifier": "Démarches avec RTE ; alimentation existante, mais pas de date ferme de mise en service de la nouvelle liaison.",
+      "evidence_ids": [
+        "e_rte",
+        "e_tech"
+      ]
+    },
+    {
+      "id": "f07",
+      "label": "Raccordement gazier",
+      "value": "14 octobre 2026",
+      "qualifier": "Contrat annoncé par la DG de NaTran ; distinguer signature et exploitation.",
+      "evidence_ids": [
+        "e_natran"
+      ]
+    },
+    {
+      "id": "f08",
+      "label": "Production gazière phase initiale",
+      "value": "15 groupes / 19 MW électriques max. au total",
+      "qualifier": "Jusqu’à 30 % des besoins électriques annoncés ; ne pas extrapoler une charge réelle.",
+      "evidence_ids": [
+        "e_gaz"
+      ]
+    },
+    {
+      "id": "f09",
+      "label": "Scénarios annuels de gaz",
+      "value": "350–1 200 GWh/an",
+      "qualifier": "Hypothèses du dossier rapportées. Aucun relevé de consommation.",
+      "evidence_ids": [
+        "e_gasmax"
+      ]
+    },
+    {
+      "id": "f10",
+      "label": "Eau",
+      "value": "Estimations non harmonisées",
+      "qualifier": "10 000 m³/an annoncés en 2025 ; environ 5,94 millions m³/an modèle externe cité en 2026. Vérification du périmètre indispensable.",
+      "evidence_ids": [
+        "e_water"
+      ]
+    },
+    {
+      "id": "f11",
+      "label": "Investissement",
+      "value": "8 Md€ annoncés en décembre",
+      "qualifier": "Jusqu’à 16 Md€ à terme évoqués ; distinguer équipements, infrastructure et engagement réalisé.",
+      "evidence_ids": [
+        "e_finance"
+      ]
+    },
+    {
+      "id": "f12",
+      "label": "Emplois",
+      "value": "30 à 50 permanents annoncés selon les dates",
+      "qualifier": "Au plus 1 000 en incluant chantier selon une déclaration ; pas un bilan constaté.",
+      "evidence_ids": [
+        "e_jobs"
+      ]
+    },
+    {
+      "id": "f13",
+      "label": "Procédure",
+      "value": "PPVE achevée ; APC répertorié",
+      "qualifier": "PPVE 26 août – 9 septembre 2026 ; APC du 27 octobre, publié le 28 ; portée juridique et prescriptions à confirmer.",
+      "evidence_ids": [
+        "e_ppve",
+        "e_apc"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m01",
+      "date": "2025-05-26",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Signature du bail Azur–SIG",
+      "details": "Le bail est rapporté par La Voix du Nord le 12 septembre 2025.",
+      "evidence_ids": [
+        "e_bail"
+      ]
+    },
+    {
+      "id": "m02",
+      "date": "2025-09-12",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Première présentation détaillée dans le corpus",
+      "details": "Reportage sur le site, ses partenaires, l’électricité existante et le scénario initial.",
+      "evidence_ids": [
+        "e_bail",
+        "e_initial",
+        "e_heat"
+      ]
+    },
+    {
+      "id": "m03",
+      "date": "2025-12-04",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Décision de cas par cas répertoriée",
+      "details": "Le dossier préfectoral liste une décision de cas par cas du 4 décembre 2025 ; teneur non relue.",
+      "evidence_ids": [
+        "e_ppve"
+      ]
+    },
+    {
+      "id": "m04",
+      "date": "2026-02-12",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Nebius annonce 240 MW",
+      "details": "Déploiement échelonné, 120 MW prévus fin 2026 et 240 MW à fin 2027 à cette date.",
+      "evidence_ids": [
+        "e_nebius"
+      ]
+    },
+    {
+      "id": "m05",
+      "date": "2026-07-01",
+      "period_precision": "month",
+      "status": "documented",
+      "title": "Premiers serveurs en fonctionnement/test (rapporté)",
+      "details": "Reportage du 7 décembre situe les premiers serveurs en juillet ; pas de date journalière ni de disponibilité client confirmée.",
+      "evidence_ids": [
+        "e_start"
+      ]
+    },
+    {
+      "id": "m06",
+      "date": "2026-08-26",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Ouverture de la PPVE",
+      "details": "Procédure électronique sur dossier SIG Reverse Industry.",
+      "evidence_ids": [
+        "e_ppve"
+      ]
+    },
+    {
+      "id": "m07",
+      "date": "2026-09-09",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Clôture prévue de la PPVE",
+      "details": "Fin de la fenêtre officielle, pas l’ensemble des autorisations.",
+      "evidence_ids": [
+        "e_ppve"
+      ]
+    },
+    {
+      "id": "m08",
+      "date": "2026-10-14",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Contrat de raccordement gazier NaTran–Azur",
+      "details": "Signature explicitement datée par Sandrine Meunier.",
+      "evidence_ids": [
+        "e_natran"
+      ]
+    },
+    {
+      "id": "m09",
+      "date": "2026-10-27",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Arrêté de prescriptions complémentaires",
+      "details": "Répertorié au registre le 28 octobre. Texte intégral non ouvert.",
+      "evidence_ids": [
+        "e_apc"
+      ]
+    },
+    {
+      "id": "m10",
+      "date": "2026-10-27",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Demande de débat public",
+      "details": "Publication sociale du collectif interpellant le maire ; réponse non documentée.",
+      "evidence_ids": [
+        "e_mayor"
+      ]
+    },
+    {
+      "id": "m11",
+      "date": "2026-11-10",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Alerte du collectif à la radio",
+      "details": "Notice d’entretien Micros-Rebelles sur les risques environnementaux.",
+      "evidence_ids": [
+        "e_petition"
+      ]
+    },
+    {
+      "id": "m12",
+      "date": "2026-11-16",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Lancement de la pétition Clim’actifs",
+      "details": "Demande de débat public et opposition à l’implantation.",
+      "evidence_ids": [
+        "e_petition"
+      ]
+    },
+    {
+      "id": "m13",
+      "date": "2026-12-04",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Enquête Reporterre sur l’appoint gazier",
+      "details": "Exposition de scénarios de gaz et de critiques ; RTE conteste la demande qui lui est attribuée.",
+      "evidence_ids": [
+        "e_relay",
+        "e_gasmax",
+        "e_rte_deny"
+      ]
+    },
+    {
+      "id": "m14",
+      "date": "2026-12-07",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Reportages sur le démarrage et les travaux",
+      "details": "Premiers serveurs en test, première salle rapportée à 60 MW dans les articles suivants. La commercialisation n’est pas confirmée.",
+      "evidence_ids": [
+        "e_start",
+        "e_tech"
+      ]
+    },
+    {
+      "id": "m15",
+      "date": "2026-12-22",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Le Monde précise les usages gaziers",
+      "details": "15 groupes pour 19 MW électriques maximum au total ; gaz transitoire envisagé et démarches RTE vers 2030.",
+      "evidence_ids": [
+        "e_gaz",
+        "e_rte",
+        "e_grdf"
+      ]
+    },
+    {
+      "id": "m16",
+      "date": "2026-12-31",
+      "period_precision": "day",
+      "status": "forecast",
+      "title": "Objectif de 120 MW fin 2026",
+      "details": "Prévision de février et de NFI ; pas d’atteinte constatée dans les ressources.",
+      "evidence_ids": [
+        "e_nebius",
+        "e_nfi"
+      ]
+    },
+    {
+      "id": "m17",
+      "date": "2027-01-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Cible de 240 MW en 2027–2028",
+      "details": "Calendriers annoncés variables selon les interlocuteurs. Représentation à l’année, pas de date de livraison précise.",
+      "evidence_ids": [
+        "e_nebius",
+        "e_nfi"
+      ]
+    },
+    {
+      "id": "m18",
+      "date": "2030-01-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Horizon de raccordement haute tension",
+      "details": "Échéance rapportée par Le Monde ; aucune convention ou date ferme relue.",
+      "evidence_ids": [
+        "e_rte"
+      ]
+    }
+  ],
+  "methodology": "Dates d’événements et de publication séparées ; chiffres et positions attribués à leurs sources. Les prévisions ne sont ni une réalisation ni une autorisation.",
+  "last_updated": "2026-12-28"
+}
